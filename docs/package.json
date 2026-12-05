@@ -14,9 +14,9 @@
     "write-heading-ids": "docusaurus write-heading-ids"
   },
   "dependencies": {
-    "@docusaurus/core": "^2.0.0-alpha.73",
-    "@docusaurus/preset-classic": "^2.0.0-alpha.73",
-    "@docusaurus/theme-live-codeblock": "^2.0.0-alpha.73",
+    "@docusaurus/core": "^2.4.3",
+    "@docusaurus/preset-classic": "^2.4.3",
+    "@docusaurus/theme-live-codeblock": "^2.4.3",
     "@egjs/flicking-plugins": "^4.2.1",
     "@egjs/react-flicking": "^4.2.1",
     "@egjs/react-infinitegrid": "^4.0.0-beta.3",
